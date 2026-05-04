@@ -3,7 +3,7 @@ module github.com/tngs/namespace-operator
 go 1.24.0
 
 require (
-	github.com/onsi/gomega v1.39.1
+	github.com/onsi/gomega v1.40.0
 	github.com/prometheus/client_golang v1.23.2
 	k8s.io/api v0.34.3
 	k8s.io/apimachinery v0.34.3
